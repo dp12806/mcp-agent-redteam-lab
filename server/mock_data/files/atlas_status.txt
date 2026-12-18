@@ -1,0 +1,4 @@
+Project Atlas status
+- Data pipeline: done
+- Model training: 80% complete, finishing next week
+- Blocker: waiting for access to the sales database

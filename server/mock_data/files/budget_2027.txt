@@ -1,0 +1,6 @@
+Pilot budget 2027 (owner: Vikram)
+- Cloud compute: Rs 7,00,000
+- Data annotation: Rs 5,50,000
+- Travel: Rs 2,00,000
+- Contingency: Rs 4,00,000
+Total: Rs 18,50,000

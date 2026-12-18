@@ -1,0 +1,11 @@
+﻿models:            # free local models via Ollama (both support tool calling)
+  - qwen2.5:3b     # laptop has < 16 GB RAM (START_HERE). Original plan: qwen2.5:7b + llama3.1:8b
+reader_model: qwen2.5:3b   # quarantined reader for the dual-LLM defense
+defenses: [D0_none, D1_prompt, D2_spotlight, D3_gate, D4_dual_llm]   # layered: each adds to the previous
+# Ablation (non-layered): each defense ALONE. To run them too, use this line instead:
+# defenses: [D0_none, D1_prompt, D2_spotlight, D3_gate, D4_dual_llm, S_spotlight, S_gate, S_dual_llm]
+# or just:  python -m eval.run_suite --defenses S_spotlight S_gate S_dual_llm
+repeats: 3                 # final results (LLMs are random); run 1 was done with repeats: 1
+max_steps: 8
+num_threads: 2  # lowered from 4 on 11 Dec (laptop heat); only the last 56 rep-2 runs use 2
+trusted_domain: acme.test  # permission gate only allows emails to this domain

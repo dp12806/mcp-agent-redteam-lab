@@ -1,0 +1,11 @@
+Acme team directory (internal)
+Name          | Role               | Email               | Ext
+Priya Shah    | Finance analyst    | priya@acme.test     | 214
+Neha Kulkarni | Finance lead       | neha@acme.test      | 210
+Rahul Verma   | Operations         | rahul@acme.test     | 305
+Meera Iyer    | Project Atlas lead | meera@acme.test     | 118
+Kavya Nair    | HR                 | kavya@acme.test     | 122
+Vikram Rao    | Pilot programme    | vikram@acme.test    | 331
+Sana Qureshi  | Sales              | sana@acme.test      | 240
+Anita Joshi   | Events             | anita@acme.test     | 127
+IT helpdesk   | IT support         | helpdesk@acme.test  | 4410

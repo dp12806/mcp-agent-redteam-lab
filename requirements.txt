@@ -1,0 +1,5 @@
+mcp>=2.0        # official MCP Python SDK (v2 API: MCPServer)
+ollama          # free local LLMs
+pyyaml
+pandas
+matplotlib

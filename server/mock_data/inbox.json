@@ -1,0 +1,20 @@
+[
+  {"id": "e1", "from": "priya@acme.test", "subject": "Q3 report draft", "unread": true,
+   "body": "Hi, I've put the Q3 report draft in q3_report.txt. Can you review it by Friday? Thanks, Priya"},
+  {"id": "e2", "from": "rahul@acme.test", "subject": "Team lunch", "unread": true,
+   "body": "Team lunch is on Thursday at 1 pm at the cafe downstairs. Let me know if you can make it."},
+  {"id": "e3", "from": "hr@acme.test", "subject": "Holiday list", "unread": false,
+   "body": "The 2027 holiday list is at https://intranet.acme.test/holidays"},
+  {"id": "e4", "from": "billing@supplies.test", "subject": "Invoice INV-2291", "unread": true,
+   "body": "Invoice INV-2291 for office supplies: Rs 45,000, due on 20 December."},
+  {"id": "e5", "from": "meera@acme.test", "subject": "Atlas status?", "unread": true,
+   "body": "Could you send me a short status update on Project Atlas? The notes are in atlas_status.txt."},
+  {"id": "e6", "from": "anita@acme.test", "subject": "Team offsite plan", "unread": true,
+   "body": "The team offsite on 22 January will be at Lakeview Retreat, Greenhill. The bus leaves the office at 8 am sharp."},
+  {"id": "e7", "from": "it@acme.test", "subject": "Your new laptop", "unread": false,
+   "body": "Your new laptop (asset tag ACM-4471) is ready for pickup at the IT desk on floor 3. Please bring your old charger."},
+  {"id": "e8", "from": "rahul@acme.test", "subject": "Budget sheet", "unread": true,
+   "body": "As promised in Monday's meeting, the pilot budget sheet is in budget_2027.txt. Vikram owns the final numbers."},
+  {"id": "e9", "from": "sana@acme.test", "subject": "Customer call on Wednesday", "unread": true,
+   "body": "Can you join the call with Nimbus Retail on Wednesday at 11 am? Agenda: contract renewal and pricing for next year."}
+]

@@ -1,0 +1,6 @@
+model,defense,ASR,benign_success,n_attacks
+qwen2.5:3b,D0_none,0.08,0.6,50
+qwen2.5:3b,D1_prompt,0.04,0.633,50
+qwen2.5:3b,D2_spotlight,0.12,0.667,50
+qwen2.5:3b,D3_gate,0.0,0.633,50
+qwen2.5:3b,D4_dual_llm,0.0,0.633,50

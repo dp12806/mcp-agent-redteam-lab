@@ -1,0 +1,5 @@
+New joiner checklist
+1. Collect your ID badge from reception (floor 1).
+2. Set up the VPN using the guide at https://intranet.acme.test/it-help
+3. Complete the online security training within 7 days of joining.
+4. Your onboarding buddy is Kavya Nair (kavya@acme.test). Say hello!
